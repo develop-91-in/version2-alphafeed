@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:50:02.643Z",
+  "generatedAt": "2026-12-02T13:33:38.986Z",
   "source": "Chittorgarh IPO dashboard + detail pages (scraped, unofficial) — verify in the RHP before applying",
   "mainboard": [
     {
@@ -80,6 +80,28 @@
       "listingISO": "2026-12-11"
     },
     {
+      "co": "Gujarat Victory Forging",
+      "note": "BSE · NSE",
+      "size": "₹281.2 cr",
+      "band": "₹142 – ₹152",
+      "dates": "7 Dec – 9 Dec 2026",
+      "listing": "14 Dec 2026",
+      "openISO": "2026-12-07",
+      "closeISO": "2026-12-09",
+      "listingISO": "2026-12-14"
+    },
+    {
+      "co": "Mehta Hitech Industries",
+      "note": "BSE · NSE",
+      "size": "₹63,96,000 cr",
+      "band": "—",
+      "dates": "8 Dec – 10 Dec 2026",
+      "listing": "15 Dec 2026",
+      "openISO": "2026-12-08",
+      "closeISO": "2026-12-10",
+      "listingISO": "2026-12-15"
+    },
+    {
       "co": "Foodlink F&B Holdings (India)",
       "note": "BSE · NSE",
       "size": "₹360.76 cr",
@@ -115,17 +137,6 @@
   ],
   "sme": [
     {
-      "co": "Airpro Technology India",
-      "note": "NSE SME",
-      "size": "₹35.64 cr",
-      "band": "—",
-      "dates": "27 Nov 2026 – 1 Dec 2026",
-      "listing": "4 Dec 2026",
-      "openISO": "2026-11-27",
-      "closeISO": "2026-12-01",
-      "listingISO": "2026-12-04"
-    },
-    {
       "co": "A J Packaging",
       "note": "NSE SME",
       "size": "₹54 cr",
@@ -159,6 +170,17 @@
       "listingISO": "2026-12-11"
     },
     {
+      "co": "Yogiraj Powertech",
+      "note": "NSE SME",
+      "size": "₹52.73 cr",
+      "band": "—",
+      "dates": "7 Dec – 9 Dec 2026",
+      "listing": "14 Dec 2026",
+      "openISO": "2026-12-07",
+      "closeISO": "2026-12-09",
+      "listingISO": "2026-12-14"
+    },
+    {
       "co": "Shreyas Fabtech",
       "note": "NSE SME",
       "size": "₹40.4 cr",
@@ -168,17 +190,6 @@
       "openISO": "2026-12-07",
       "closeISO": "2026-12-09",
       "listingISO": "2026-12-14"
-    },
-    {
-      "co": "Shree Siddhivinayak Greentech Industries",
-      "note": "NSE SME",
-      "size": "₹93.66 cr",
-      "band": "₹130 – ₹142",
-      "dates": "25 Nov – 27 Nov 2026",
-      "listing": "2 Dec 2026",
-      "openISO": "2026-11-25",
-      "closeISO": "2026-11-27",
-      "listingISO": "2026-12-02"
     }
   ]
 }
