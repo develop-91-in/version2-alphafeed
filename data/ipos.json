@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-04T17:49:29.605Z",
+  "generatedAt": "2026-12-05T00:37:27.933Z",
   "source": "Chittorgarh IPO dashboard + detail pages (scraped, unofficial) — verify in the RHP before applying",
   "mainboard": [
-    {
-      "co": "Swara Baby Products",
-      "note": "BSE · NSE",
-      "size": "₹799.88 cr",
-      "band": "₹105 – ₹111",
-      "dates": "2 Dec – 4 Dec 2026",
-      "listing": "9 Dec 2026",
-      "openISO": "2026-12-02",
-      "closeISO": "2026-12-04",
-      "listingISO": "2026-12-09"
-    },
-    {
-      "co": "Monomark Engineering (India)",
-      "note": "BSE · NSE",
-      "size": "₹175.5 cr",
-      "band": "₹60 – ₹65",
-      "dates": "2 Dec – 4 Dec 2026",
-      "listing": "9 Dec 2026",
-      "openISO": "2026-12-02",
-      "closeISO": "2026-12-04",
-      "listingISO": "2026-12-09"
-    },
     {
       "co": "Encube Ethicals",
       "note": "BSE · NSE",
@@ -122,6 +100,28 @@
       "openISO": "2026-12-09",
       "closeISO": "2026-12-11",
       "listingISO": "2026-12-16"
+    },
+    {
+      "co": "Monomark Engineering (India)",
+      "note": "BSE · NSE",
+      "size": "₹175.5 cr",
+      "band": "₹60 – ₹65",
+      "dates": "2 Dec – 4 Dec 2026",
+      "listing": "9 Dec 2026",
+      "openISO": "2026-12-02",
+      "closeISO": "2026-12-04",
+      "listingISO": "2026-12-09"
+    },
+    {
+      "co": "Swara Baby Products",
+      "note": "BSE · NSE",
+      "size": "₹799.88 cr",
+      "band": "₹105 – ₹111",
+      "dates": "2 Dec – 4 Dec 2026",
+      "listing": "9 Dec 2026",
+      "openISO": "2026-12-02",
+      "closeISO": "2026-12-04",
+      "listingISO": "2026-12-09"
     },
     {
       "co": "Matangi Rubber",
