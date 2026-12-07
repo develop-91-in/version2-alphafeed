@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:26:44.601Z",
+  "generatedAt": "2026-12-07T03:43:41.265Z",
   "source": "Chittorgarh IPO dashboard + detail pages (scraped, unofficial) — verify in the RHP before applying",
   "mainboard": [
     {
@@ -104,8 +104,8 @@
     {
       "co": "Social Worth Technologies",
       "note": "BSE · NSE",
-      "size": "—",
-      "band": "—",
+      "size": "₹1,418.81 cr",
+      "band": "₹170 – ₹179",
       "dates": "10 Dec – 14 Dec 2026",
       "listing": "17 Dec 2026",
       "openISO": "2026-12-10",
@@ -122,6 +122,17 @@
       "openISO": "2026-12-10",
       "closeISO": "2026-12-14",
       "listingISO": "2026-12-17"
+    },
+    {
+      "co": "Oravel Stays (OYO)",
+      "note": "BSE · NSE",
+      "size": "₹3,350 cr",
+      "band": "₹12 – ₹13",
+      "dates": "11 Dec – 15 Dec 2026",
+      "listing": "18 Dec 2026",
+      "openISO": "2026-12-11",
+      "closeISO": "2026-12-15",
+      "listingISO": "2026-12-18"
     },
     {
       "co": "Monomark Engineering (India)",
@@ -144,17 +155,6 @@
       "openISO": "2026-12-02",
       "closeISO": "2026-12-04",
       "listingISO": "2026-12-09"
-    },
-    {
-      "co": "Matangi Rubber",
-      "note": "BSE · NSE",
-      "size": "₹125.16 cr",
-      "band": "₹163 – ₹172",
-      "dates": "1 Dec – 3 Dec 2026",
-      "listing": "8 Dec 2026",
-      "openISO": "2026-12-01",
-      "closeISO": "2026-12-03",
-      "listingISO": "2026-12-08"
     }
   ],
   "sme": [
