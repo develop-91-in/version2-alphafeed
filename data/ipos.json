@@ -1,18 +1,7 @@
 {
-  "generatedAt": "2026-12-09T13:14:59.322Z",
+  "generatedAt": "2026-12-10T04:25:12.889Z",
   "source": "Chittorgarh IPO dashboard + detail pages (scraped, unofficial) — verify in the RHP before applying",
   "mainboard": [
-    {
-      "co": "Gujarat Victory Forging",
-      "note": "BSE · NSE",
-      "size": "₹281.2 cr",
-      "band": "₹142 – ₹152",
-      "dates": "7 Dec – 9 Dec 2026",
-      "listing": "14 Dec 2026",
-      "openISO": "2026-12-07",
-      "closeISO": "2026-12-09",
-      "listingISO": "2026-12-14"
-    },
     {
       "co": "Mehta Hitech Industries",
       "note": "BSE · NSE",
@@ -102,6 +91,17 @@
       "listingISO": "2026-12-18"
     },
     {
+      "co": "Gujarat Victory Forging",
+      "note": "BSE · NSE",
+      "size": "₹281.2 cr",
+      "band": "₹142 – ₹152",
+      "dates": "7 Dec – 9 Dec 2026",
+      "listing": "14 Dec 2026",
+      "openISO": "2026-12-07",
+      "closeISO": "2026-12-09",
+      "listingISO": "2026-12-14"
+    },
+    {
       "co": "Integris Medtech",
       "note": "BSE · NSE",
       "size": "₹1,112.6 cr",
@@ -140,10 +140,10 @@
       "size": "₹2,830.79 cr",
       "band": "₹625 – ₹657",
       "dates": "3 Dec – 7 Dec 2026",
-      "listing": "10 Dec 2026",
+      "listing": "To be announced",
       "openISO": "2026-12-03",
       "closeISO": "2026-12-07",
-      "listingISO": "2026-12-10"
+      "listingISO": ""
     },
     {
       "co": "Monomark Engineering (India)",
@@ -158,39 +158,6 @@
     }
   ],
   "sme": [
-    {
-      "co": "Cloud Interiors",
-      "note": "BSE SME",
-      "size": "₹43.03 cr",
-      "band": "₹64 – ₹66",
-      "dates": "7 Dec – 9 Dec 2026",
-      "listing": "14 Dec 2026",
-      "openISO": "2026-12-07",
-      "closeISO": "2026-12-09",
-      "listingISO": "2026-12-14"
-    },
-    {
-      "co": "Yogiraj Powertech",
-      "note": "NSE SME",
-      "size": "₹52.73 cr",
-      "band": "—",
-      "dates": "7 Dec – 9 Dec 2026",
-      "listing": "14 Dec 2026",
-      "openISO": "2026-12-07",
-      "closeISO": "2026-12-09",
-      "listingISO": "2026-12-14"
-    },
-    {
-      "co": "Mother Agri Food",
-      "note": "BSE SME",
-      "size": "₹26.57 cr",
-      "band": "₹40 – ₹42",
-      "dates": "8 Dec – 10 Dec 2026",
-      "listing": "15 Dec 2026",
-      "openISO": "2026-12-08",
-      "closeISO": "2026-12-10",
-      "listingISO": "2026-12-15"
-    },
     {
       "co": "Aditya Creative Ornaments",
       "note": "NSE SME",
@@ -223,6 +190,39 @@
       "openISO": "2026-12-11",
       "closeISO": "2026-12-15",
       "listingISO": "2026-12-18"
+    },
+    {
+      "co": "Alps Digital Devices",
+      "note": "NSE SME",
+      "size": "₹56.75 cr",
+      "band": "₹112 – ₹118",
+      "dates": "15 Dec – 17 Dec 2026",
+      "listing": "22 Dec 2026",
+      "openISO": "2026-12-15",
+      "closeISO": "2026-12-17",
+      "listingISO": "2026-12-22"
+    },
+    {
+      "co": "Meta Tech Ventures",
+      "note": "BSE SME",
+      "size": "₹16.18 cr",
+      "band": "—",
+      "dates": "15 Dec – 17 Dec 2026",
+      "listing": "22 Dec 2026",
+      "openISO": "2026-12-15",
+      "closeISO": "2026-12-17",
+      "listingISO": "2026-12-22"
+    },
+    {
+      "co": "Dasra Healthcare",
+      "note": "NSE SME",
+      "size": "₹72.75 cr",
+      "band": "₹184 – ₹194",
+      "dates": "15 Dec – 17 Dec 2026",
+      "listing": "22 Dec 2026",
+      "openISO": "2026-12-15",
+      "closeISO": "2026-12-17",
+      "listingISO": "2026-12-22"
     }
   ]
 }
