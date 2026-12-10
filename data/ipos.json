@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-10T04:25:12.889Z",
+  "generatedAt": "2026-12-10T19:59:43.409Z",
   "source": "Chittorgarh IPO dashboard + detail pages (scraped, unofficial) — verify in the RHP before applying",
   "mainboard": [
-    {
-      "co": "Mehta Hitech Industries",
-      "note": "BSE · NSE",
-      "size": "₹153.24 cr",
-      "band": "₹225 – ₹240",
-      "dates": "8 Dec – 10 Dec 2026",
-      "listing": "15 Dec 2026",
-      "openISO": "2026-12-08",
-      "closeISO": "2026-12-10",
-      "listingISO": "2026-12-15"
-    },
-    {
-      "co": "Milestone Gears",
-      "note": "BSE · NSE",
-      "size": "₹975 cr",
-      "band": "₹211 – ₹222",
-      "dates": "8 Dec – 10 Dec 2026",
-      "listing": "15 Dec 2026",
-      "openISO": "2026-12-08",
-      "closeISO": "2026-12-10",
-      "listingISO": "2026-12-15"
-    },
     {
       "co": "InCred Holdings",
       "note": "BSE · NSE",
@@ -49,7 +27,7 @@
     {
       "co": "Social Worth Technologies",
       "note": "BSE · NSE",
-      "size": "₹1,418.81 cr",
+      "size": "₹1,418.39 cr",
       "band": "₹170 – ₹179",
       "dates": "10 Dec – 14 Dec 2026",
       "listing": "17 Dec 2026",
@@ -91,6 +69,28 @@
       "listingISO": "2026-12-18"
     },
     {
+      "co": "Milestone Gears",
+      "note": "BSE · NSE",
+      "size": "₹975 cr",
+      "band": "₹211 – ₹222",
+      "dates": "8 Dec – 10 Dec 2026",
+      "listing": "15 Dec 2026",
+      "openISO": "2026-12-08",
+      "closeISO": "2026-12-10",
+      "listingISO": "2026-12-15"
+    },
+    {
+      "co": "Mehta Hitech Industries",
+      "note": "BSE · NSE",
+      "size": "₹153.24 cr",
+      "band": "₹225 – ₹240",
+      "dates": "8 Dec – 10 Dec 2026",
+      "listing": "15 Dec 2026",
+      "openISO": "2026-12-08",
+      "closeISO": "2026-12-10",
+      "listingISO": "2026-12-15"
+    },
+    {
       "co": "Gujarat Victory Forging",
       "note": "BSE · NSE",
       "size": "₹281.2 cr",
@@ -126,7 +126,7 @@
     {
       "co": "TMC Transformers (India)",
       "note": "BSE · NSE",
-      "size": "₹549.79 cr",
+      "size": "₹550 cr",
       "band": "₹611 – ₹642",
       "dates": "4 Dec – 8 Dec 2026",
       "listing": "11 Dec 2026",
@@ -137,7 +137,7 @@
     {
       "co": "Encube Ethicals",
       "note": "BSE · NSE",
-      "size": "₹2,830.79 cr",
+      "size": "₹2,830 cr",
       "band": "₹625 – ₹657",
       "dates": "3 Dec – 7 Dec 2026",
       "listing": "To be announced",
