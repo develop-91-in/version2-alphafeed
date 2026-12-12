@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-11T10:06:37.195Z",
+  "generatedAt": "2026-12-12T03:36:01.257Z",
   "source": "Chittorgarh IPO dashboard + detail pages (scraped, unofficial) — verify in the RHP before applying",
   "mainboard": [
-    {
-      "co": "InCred Holdings",
-      "note": "BSE · NSE",
-      "size": "₹1,494.05 cr",
-      "band": "₹123 – ₹130",
-      "dates": "9 Dec – 11 Dec 2026",
-      "listing": "16 Dec 2026",
-      "openISO": "2026-12-09",
-      "closeISO": "2026-12-11",
-      "listingISO": "2026-12-16"
-    },
-    {
-      "co": "Veritas Finance",
-      "note": "BSE · NSE",
-      "size": "₹1,183.57 cr",
-      "band": "₹333 – ₹351",
-      "dates": "9 Dec – 11 Dec 2026",
-      "listing": "16 Dec 2026",
-      "openISO": "2026-12-09",
-      "closeISO": "2026-12-11",
-      "listingISO": "2026-12-16"
-    },
     {
       "co": "Social Worth Technologies",
       "note": "BSE · NSE",
@@ -124,6 +102,28 @@
       "listingISO": "2026-12-28"
     },
     {
+      "co": "Veritas Finance",
+      "note": "BSE · NSE",
+      "size": "₹1,183.57 cr",
+      "band": "₹333 – ₹351",
+      "dates": "9 Dec – 11 Dec 2026",
+      "listing": "16 Dec 2026",
+      "openISO": "2026-12-09",
+      "closeISO": "2026-12-11",
+      "listingISO": "2026-12-16"
+    },
+    {
+      "co": "InCred Holdings",
+      "note": "BSE · NSE",
+      "size": "₹1,494.05 cr",
+      "band": "₹123 – ₹130",
+      "dates": "9 Dec – 11 Dec 2026",
+      "listing": "16 Dec 2026",
+      "openISO": "2026-12-09",
+      "closeISO": "2026-12-11",
+      "listingISO": "2026-12-16"
+    },
+    {
       "co": "Milestone Gears",
       "note": "BSE · NSE",
       "size": "₹975 cr",
@@ -158,17 +158,6 @@
     }
   ],
   "sme": [
-    {
-      "co": "Aditya Creative Ornaments",
-      "note": "NSE SME",
-      "size": "₹55.08 cr",
-      "band": "₹101 – ₹106",
-      "dates": "9 Dec – 11 Dec 2026",
-      "listing": "16 Dec 2026",
-      "openISO": "2026-12-09",
-      "closeISO": "2026-12-11",
-      "listingISO": "2026-12-16"
-    },
     {
       "co": "Govindah Nutrition",
       "note": "BSE SME",
@@ -223,6 +212,17 @@
       "openISO": "2026-12-15",
       "closeISO": "2026-12-17",
       "listingISO": "2026-12-22"
+    },
+    {
+      "co": "Aditya Creative Ornaments",
+      "note": "NSE SME",
+      "size": "₹55.08 cr",
+      "band": "₹101 – ₹106",
+      "dates": "9 Dec – 11 Dec 2026",
+      "listing": "16 Dec 2026",
+      "openISO": "2026-12-09",
+      "closeISO": "2026-12-11",
+      "listingISO": "2026-12-16"
     }
   ]
 }
