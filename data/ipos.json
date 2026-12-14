@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:59:16.711Z",
+  "generatedAt": "2026-12-14T13:48:09.295Z",
   "source": "Chittorgarh IPO dashboard + detail pages (scraped, unofficial) — verify in the RHP before applying",
   "mainboard": [
     {
@@ -27,7 +27,7 @@
     {
       "co": "Atomberg Technologies",
       "note": "BSE · NSE",
-      "size": "₹1,329.57 cr",
+      "size": "₹1,329.26 cr",
       "band": "₹120 – ₹127",
       "dates": "11 Dec – 15 Dec 2026",
       "listing": "18 Dec 2026",
@@ -71,8 +71,8 @@
     {
       "co": "Carlsberg India",
       "note": "BSE · NSE",
-      "size": "₹8,64,18,887 cr",
-      "band": "—",
+      "size": "₹3,672.8 cr",
+      "band": "₹404 – ₹425",
       "dates": "17 Dec – 21 Dec 2026",
       "listing": "24 Dec 2026",
       "openISO": "2026-12-17",
@@ -82,8 +82,8 @@
     {
       "co": "Ujin Pharma",
       "note": "BSE · NSE",
-      "size": "₹1,91,51,400 cr",
-      "band": "—",
+      "size": "₹293.02 cr",
+      "band": "₹145 – ₹153",
       "dates": "17 Dec – 21 Dec 2026",
       "listing": "24 Dec 2026",
       "openISO": "2026-12-17",
@@ -93,8 +93,8 @@
     {
       "co": "Hotel Polo Towers",
       "note": "BSE · NSE",
-      "size": "—",
-      "band": "—",
+      "size": "₹418 cr",
+      "band": "₹255 – ₹268",
       "dates": "17 Dec – 21 Dec 2026",
       "listing": "24 Dec 2026",
       "openISO": "2026-12-17",
@@ -118,10 +118,10 @@
       "size": "₹750 cr",
       "band": "—",
       "dates": "18 Dec – 22 Dec 2026",
-      "listing": "28 Dec 2026",
+      "listing": "31 Dec 2026",
       "openISO": "2026-12-18",
       "closeISO": "2026-12-22",
-      "listingISO": "2026-12-28"
+      "listingISO": "2026-12-31"
     },
     {
       "co": "Anjali Labtech",
@@ -158,17 +158,6 @@
     }
   ],
   "sme": [
-    {
-      "co": "Govindah Nutrition",
-      "note": "BSE SME",
-      "size": "₹72.08 cr",
-      "band": "₹169 – ₹178",
-      "dates": "11 Dec – 15 Dec 2026",
-      "listing": "18 Dec 2026",
-      "openISO": "2026-12-11",
-      "closeISO": "2026-12-15",
-      "listingISO": "2026-12-18"
-    },
     {
       "co": "Alps Digital Devices",
       "note": "NSE SME",
@@ -214,15 +203,26 @@
       "listingISO": "2026-12-22"
     },
     {
-      "co": "Aditya Creative Ornaments",
+      "co": "Harit Industries",
       "note": "NSE SME",
-      "size": "₹55.08 cr",
-      "band": "₹101 – ₹106",
-      "dates": "9 Dec – 11 Dec 2026",
-      "listing": "16 Dec 2026",
-      "openISO": "2026-12-09",
-      "closeISO": "2026-12-11",
-      "listingISO": "2026-12-16"
+      "size": "₹70 cr",
+      "band": "₹114 – ₹120",
+      "dates": "17 Dec – 21 Dec 2026",
+      "listing": "24 Dec 2026",
+      "openISO": "2026-12-17",
+      "closeISO": "2026-12-21",
+      "listingISO": "2026-12-24"
+    },
+    {
+      "co": "Apar Advertisers",
+      "note": "BSE SME",
+      "size": "₹18.74 cr",
+      "band": "₹71 – ₹75",
+      "dates": "18 Dec – 22 Dec 2026",
+      "listing": "28 Dec 2026",
+      "openISO": "2026-12-18",
+      "closeISO": "2026-12-22",
+      "listingISO": "2026-12-28"
     }
   ]
 }
