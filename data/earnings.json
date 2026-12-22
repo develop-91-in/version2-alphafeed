@@ -1,13 +1,7 @@
 {
-  "generatedAt": "2026-12-20T14:03:10.453Z",
+  "generatedAt": "2026-12-22T00:01:33.853Z",
   "source": "NSE event calendar (unofficial API) — board-meeting dates for financial results; call times are not published here",
   "entries": [
-    {
-      "dateISO": "2026-12-21",
-      "co": "Travelstack Tech Limited",
-      "tk": "TRAVELPLUS",
-      "type": "Q2 FY27 results announcement"
-    },
     {
       "dateISO": "2026-12-23",
       "co": "Ansal Properties & Infrastructure Limited",
@@ -30,6 +24,12 @@
       "dateISO": "2026-12-24",
       "co": "Matangi Rubber Limited",
       "tk": "MATANGI",
+      "type": "Q2 FY27 results announcement"
+    },
+    {
+      "dateISO": "2026-12-30",
+      "co": "Milestone Gears Limited",
+      "tk": "MILEGEARS",
       "type": "Q2 FY27 results announcement"
     }
   ]

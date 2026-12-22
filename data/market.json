@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:33:22.373Z",
+  "generatedAt": "2026-12-22T00:01:30.608Z",
   "source": "Yahoo Finance unofficial endpoint — no SLA, may change",
   "note": "Indian indices freeze on exchange holidays/weekends (normal). MCX Gold/Silver/Crude are DERIVED from COMEX futures x USD/INR, approx — not an official MCX feed. For official MCX, add a licensed feed.",
   "items": [
@@ -12,7 +12,7 @@
       "changePct": -0.65,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.308Z",
+      "timestamp": "2026-12-22T00:01:28.810Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -24,7 +24,7 @@
       "changePct": -0.58,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.404Z",
+      "timestamp": "2026-12-22T00:01:28.874Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -36,7 +36,7 @@
       "changePct": -1.57,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.466Z",
+      "timestamp": "2026-12-22T00:01:28.931Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -48,7 +48,7 @@
       "changePct": 0.07,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.520Z",
+      "timestamp": "2026-12-22T00:01:28.980Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -60,7 +60,7 @@
       "changePct": 0.15,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.583Z",
+      "timestamp": "2026-12-22T00:01:29.025Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -72,7 +72,7 @@
       "changePct": -0.54,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.648Z",
+      "timestamp": "2026-12-22T00:01:29.073Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -84,7 +84,7 @@
       "changePct": -1.47,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.711Z",
+      "timestamp": "2026-12-22T00:01:29.125Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -96,7 +96,7 @@
       "changePct": -1.11,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.850Z",
+      "timestamp": "2026-12-22T00:01:29.172Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -108,7 +108,7 @@
       "changePct": -1.61,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:20.903Z",
+      "timestamp": "2026-12-22T00:01:29.259Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -120,7 +120,7 @@
       "changePct": -0.7,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.001Z",
+      "timestamp": "2026-12-22T00:01:29.311Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -132,7 +132,7 @@
       "changePct": -0.07,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.059Z",
+      "timestamp": "2026-12-22T00:01:29.364Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -144,7 +144,7 @@
       "changePct": -4.3,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.118Z",
+      "timestamp": "2026-12-22T00:01:29.427Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -156,7 +156,7 @@
       "changePct": -1.15,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.175Z",
+      "timestamp": "2026-12-22T00:01:29.482Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -168,7 +168,7 @@
       "changePct": -0.58,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.230Z",
+      "timestamp": "2026-12-22T00:01:29.531Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -180,43 +180,43 @@
       "changePct": -0.45,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.291Z",
+      "timestamp": "2026-12-22T00:01:29.615Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "S&P 500",
       "label": "S&P 500",
       "region": "United States",
-      "price": 7326.4,
-      "change": 25.07,
-      "changePct": 0.34,
+      "price": 7349.16,
+      "change": 47.83,
+      "changePct": 0.66,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.362Z",
+      "timestamp": "2026-12-22T00:01:29.676Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "NASDAQ",
       "label": "NASDAQ",
       "region": "United States",
-      "price": 24921.367,
-      "change": 33.188,
-      "changePct": 0.13,
+      "price": 25017.283,
+      "change": 129.104,
+      "changePct": 0.52,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.415Z",
+      "timestamp": "2026-12-22T00:01:29.731Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "DOW JONES",
       "label": "DOW JONES",
       "region": "United States",
-      "price": 49709.9,
-      "change": 135.27,
-      "changePct": 0.27,
+      "price": 49799.83,
+      "change": 225.199,
+      "changePct": 0.45,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.465Z",
+      "timestamp": "2026-12-22T00:01:29.790Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -228,7 +228,7 @@
       "changePct": 0.64,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.525Z",
+      "timestamp": "2026-12-22T00:01:29.839Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -240,7 +240,7 @@
       "changePct": 1.26,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.616Z",
+      "timestamp": "2026-12-22T00:01:29.896Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -252,7 +252,7 @@
       "changePct": 1.58,
       "dec": 0,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.668Z",
+      "timestamp": "2026-12-22T00:01:30.012Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -264,7 +264,7 @@
       "changePct": 0.95,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.732Z",
+      "timestamp": "2026-12-22T00:01:30.061Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -276,7 +276,7 @@
       "changePct": 2.71,
       "dec": 0,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.786Z",
+      "timestamp": "2026-12-22T00:01:30.106Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
@@ -288,103 +288,103 @@
       "changePct": 0.13,
       "dec": 2,
       "unit": "",
-      "timestamp": "2026-12-21T17:33:21.873Z",
+      "timestamp": "2026-12-22T00:01:30.165Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "BRENT",
       "label": "BRENT CRUDE",
       "region": "Global",
-      "price": 87.89,
-      "change": 0.09,
-      "changePct": 0.1,
+      "price": 88.71,
+      "change": 0.12,
+      "changePct": 0.14,
       "dec": 2,
       "unit": "$/bbl",
-      "timestamp": "2026-12-21T17:33:21.929Z",
+      "timestamp": "2026-12-22T00:01:30.210Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "WTI",
       "label": "WTI CRUDE",
       "region": "Global",
-      "price": 81.08,
-      "change": 0.39,
-      "changePct": 0.48,
+      "price": 81.83,
+      "change": 0.16,
+      "changePct": 0.2,
       "dec": 2,
       "unit": "$/bbl",
-      "timestamp": "2026-12-21T17:33:21.979Z",
+      "timestamp": "2026-12-22T00:01:30.256Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "GOLD SPOT",
       "label": "GOLD SPOT",
       "region": "Global",
-      "price": 3640.4,
-      "change": -37.5,
-      "changePct": -1.02,
+      "price": 3644,
+      "change": 8.1,
+      "changePct": 0.22,
       "dec": 2,
       "unit": "$/oz",
-      "timestamp": "2026-12-21T17:33:22.029Z",
+      "timestamp": "2026-12-22T00:01:30.301Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "SILVER SPOT",
       "label": "SILVER SPOT",
       "region": "Global",
-      "price": 42.28,
-      "change": -0.859,
-      "changePct": -1.99,
+      "price": 42.45,
+      "change": 0.144,
+      "changePct": 0.34,
       "dec": 3,
       "unit": "$/oz",
-      "timestamp": "2026-12-21T17:33:22.122Z",
+      "timestamp": "2026-12-22T00:01:30.349Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "US 10Y YIELD",
       "label": "US 10Y YIELD",
       "region": "United States",
-      "price": 5.011,
-      "change": 0.032,
-      "changePct": 0.64,
+      "price": 5.01,
+      "change": 0.031,
+      "changePct": 0.62,
       "dec": 2,
       "unit": "%",
-      "timestamp": "2026-12-21T17:33:22.224Z",
+      "timestamp": "2026-12-22T00:01:30.507Z",
       "source": "Yahoo Finance (unofficial)"
     },
     {
       "symbol": "MCX GOLD",
       "label": "MCX GOLD",
       "region": "India",
-      "price": 108100,
-      "change": -1114,
-      "changePct": -1.02,
+      "price": 108206,
+      "change": 241,
+      "changePct": 0.22,
       "dec": 0,
       "unit": "₹/10g",
-      "timestamp": "2026-12-21T17:33:22.312Z",
+      "timestamp": "2026-12-22T00:01:30.555Z",
       "source": "Derived from COMEX GC=F x USD/INR — approx"
     },
     {
       "symbol": "MCX SILVER",
       "label": "MCX SILVER",
       "region": "India",
-      "price": 125548,
-      "change": -2551,
-      "changePct": -1.99,
+      "price": 126053,
+      "change": 428,
+      "changePct": 0.34,
       "dec": 0,
       "unit": "₹/kg",
-      "timestamp": "2026-12-21T17:33:22.365Z",
+      "timestamp": "2026-12-22T00:01:30.605Z",
       "source": "Derived from COMEX SI=F x USD/INR — approx"
     },
     {
       "symbol": "MCX CRUDE",
       "label": "MCX CRUDE",
       "region": "India",
-      "price": 7489,
-      "change": 36,
-      "changePct": 0.48,
+      "price": 7558,
+      "change": 15,
+      "changePct": 0.2,
       "dec": 0,
       "unit": "₹/bbl",
-      "timestamp": "2026-12-21T17:33:22.373Z",
+      "timestamp": "2026-12-22T00:01:30.608Z",
       "source": "Derived from WTI CL=F x USD/INR — approx"
     }
   ]

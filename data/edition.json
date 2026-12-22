@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-21T17:33:22.373Z",
+  "generatedAt": "2026-12-22T00:01:30.608Z",
   "articles": [
+    {
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "desc": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "pubDate": "2026-12-21T18:05:26-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 22:44:35 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "desc": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+      "desc": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+      "pubDate": "Mon, 21 Dec 2026 18:26:21 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
     {
       "title": "Russia accused of involvement in deadly Serbia factory blasts",
       "desc": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
@@ -32,54 +82,84 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
-      "pubDate": "Mon, 21 Dec 2026 18:03:58 +0530",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "desc": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT",
       "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "French FM enters Gaza, calls on Israel to lift blockade",
-      "desc": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 12:12:28 +0000",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "pubDate": "2026-12-21T18:05:26-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT",
+      "image": "",
+      "source": "BBC Technology",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 22:44:35 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "desc": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "pubDate": "2026-12-21T14:00:00-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+      "desc": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+      "pubDate": "Mon, 21 Dec 2026 18:26:21 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
-      "desc": "Seven BSE 200 stocks touched fresh 52-week lows on Monday as the Sensex plunged 377 points to 83,277. Ambuja Cements, Patanjali Foods, Suzlon Energy and Waaree Energies were among stocks facing significant selling pressure.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
-      "pubDate": "Mon, 21 Dec 2026 17:10:56 +0530",
+      "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+      "desc": "The changes highlight growing concerns over how to keep powerful AI systems under human control as they increasingly work independently, collaborate with other machines and make decisions without direct supervision.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms",
+      "pubDate": "Mon, 21 Dec 2026 23:53:06 +0530",
       "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-      "desc": "Demonstrators condemn new Victoria government&#039;s plan to dump groundbreaking treaty 12 months after signing.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 11:34:23 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
-      "desc": "The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. A stronger dollar, crude oil pressures and weak equities weighed on the currency, though inflows offered some support. It moved between 92.24 and 92.45, after Friday’s 11-paise fall. Brent futures eased to USD 89.49, while reserves rose USD 3.454 billion to USD 702.042 billion.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
-      "pubDate": "Mon, 21 Dec 2026 16:56:35 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
     },
     {
       "title": "Russia accused of involvement in deadly Serbia factory blasts",
@@ -117,9 +197,9 @@
       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Mon, 21 Dec 2026 15:54:41 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Technology",
+      "section": "technology",
+      "sectionLabel": "Technology"
     },
     {
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -128,16 +208,6 @@
       "pubDate": "2026-12-21T10:00:00-05:00",
       "image": "",
       "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 14:53:39 GMT",
-      "image": "",
-      "source": "BBC Technology",
       "section": "technology",
       "sectionLabel": "Technology"
     },
@@ -152,16 +222,6 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "desc": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "pubDate": "2026-12-21T09:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
       "title": "Singapore widens Megaspeed probe to three more companies",
       "desc": "Singapore's senior minister for national security said legal grounds had been found for further action against Megaspeed, the company alleged to be involved in smuggling Nvidia chips to China in contravention of US export controls.",
       "link": "https://economictimes.indiatimes.com/tech/technology/singapore-widens-megaspeed-probe-to-three-more-companies/articleshow/136922929.cms",
@@ -172,7 +232,7 @@
       "sectionLabel": "Business"
     },
     {
-      "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
+      "title": "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
       "desc": "",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
       "pubDate": "Mon, 21 Dec 2026 18:03:58 +0530",
@@ -180,16 +240,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Gold coins tucked away at home sell for nearly £70,000 at auction",
-      "desc": "The gold proof £5 coin from the collection found in mid Wales sold for £2,700 on 16 December.",
-      "link": "https://www.bbc.co.uk/news/articles/cq9884k78rdyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 12:21:30 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
     },
     {
       "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
@@ -202,26 +252,6 @@
       "sectionLabel": "IPO Centre"
     },
     {
-      "title": "French FM enters Gaza, calls on Israel to lift blockade",
-      "desc": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 12:12:28 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "desc": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "pubDate": "2026-12-21T07:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
       "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
       "desc": "Seven BSE 200 stocks touched fresh 52-week lows on Monday as the Sensex plunged 377 points to 83,277. Ambuja Cements, Patanjali Foods, Suzlon Energy and Waaree Energies were among stocks facing significant selling pressure.",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
@@ -232,16 +262,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-      "desc": "Demonstrators condemn new Victoria government&#039;s plan to dump groundbreaking treaty 12 months after signing.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 11:34:23 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
       "desc": "The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. A stronger dollar, crude oil pressures and weak equities weighed on the currency, though inflows offered some support. It moved between 92.24 and 92.45, after Friday’s 11-paise fall. Brent futures eased to USD 89.49, while reserves rose USD 3.454 billion to USD 702.042 billion.",
       "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
@@ -250,16 +270,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-      "desc": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 10:43:05 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "NxtGen welcomes new shareholders as it scales three businesses for the AI era",
@@ -482,16 +492,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "desc": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "pubDate": "2026-12-20T21:03:04-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
       "title": "Gold rises as markets await US inflation data for Fed rate clues",
       "desc": "Gold rose 0.6 per cent in Asia on Monday after a 1 per cent previous-session fall, while US futures gained 0.5 per cent. Bullion remained nearly 2 per cent lower for the week. Investors awaited Wednesday’s US PCE inflation data, as traders saw an 84 per cent chance of a January rate hike. Fed official John Williams backed tighter policy. Asian demand stayed subdued, but lower prices drew Indian buyers.",
       "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
@@ -553,7 +553,7 @@
     },
     {
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "desc": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "desc": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
       "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Mon, 21 Dec 2026 00:28:22 GMT",
       "image": "",
@@ -570,30 +570,10 @@
       "source": "BBC World",
       "section": "global-news",
       "sectionLabel": "Global News"
-    },
-    {
-      "title": "Cocaine addiction recovery like 'wakening from the dead'",
-      "desc": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 00:00:06 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "India to host global FIU meet in February",
-      "desc": "India will host a global meeting of over 180 financial intelligence units in New Delhi in February 2027. The Egmont Group meetings will take place at Yashobhoomi, Dwarka, from February 8 to 11. Participants will discuss emerging issues and methods to combat money laundering and terrorist financing worldwide. India's Financial Intelligence Unit under the Finance Ministry will host the global meeting in Delhi.",
-      "link": "https://economictimes.indiatimes.com/news/economy/finance/india-to-host-global-fiu-meet-in-february/articleshow/136904449.cms",
-      "pubDate": "Mon, 21 Dec 2026 01:11:42 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-21T17:33:22.373Z",
+    "generatedAt": "2026-12-22T00:01:30.608Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, may change",
     "note": "Indian indices freeze on exchange holidays/weekends (normal). MCX Gold/Silver/Crude are DERIVED from COMEX futures x USD/INR, approx — not an official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -606,7 +586,7 @@
         "changePct": -0.65,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.308Z",
+        "timestamp": "2026-12-22T00:01:28.810Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -618,7 +598,7 @@
         "changePct": -0.58,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.404Z",
+        "timestamp": "2026-12-22T00:01:28.874Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -630,7 +610,7 @@
         "changePct": -1.57,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.466Z",
+        "timestamp": "2026-12-22T00:01:28.931Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -642,7 +622,7 @@
         "changePct": 0.07,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.520Z",
+        "timestamp": "2026-12-22T00:01:28.980Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -654,7 +634,7 @@
         "changePct": 0.15,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.583Z",
+        "timestamp": "2026-12-22T00:01:29.025Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -666,7 +646,7 @@
         "changePct": -0.54,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.648Z",
+        "timestamp": "2026-12-22T00:01:29.073Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -678,7 +658,7 @@
         "changePct": -1.47,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.711Z",
+        "timestamp": "2026-12-22T00:01:29.125Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -690,7 +670,7 @@
         "changePct": -1.11,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.850Z",
+        "timestamp": "2026-12-22T00:01:29.172Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -702,7 +682,7 @@
         "changePct": -1.61,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:20.903Z",
+        "timestamp": "2026-12-22T00:01:29.259Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -714,7 +694,7 @@
         "changePct": -0.7,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.001Z",
+        "timestamp": "2026-12-22T00:01:29.311Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -726,7 +706,7 @@
         "changePct": -0.07,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.059Z",
+        "timestamp": "2026-12-22T00:01:29.364Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -738,7 +718,7 @@
         "changePct": -4.3,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.118Z",
+        "timestamp": "2026-12-22T00:01:29.427Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -750,7 +730,7 @@
         "changePct": -1.15,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.175Z",
+        "timestamp": "2026-12-22T00:01:29.482Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -762,7 +742,7 @@
         "changePct": -0.58,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.230Z",
+        "timestamp": "2026-12-22T00:01:29.531Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -774,43 +754,43 @@
         "changePct": -0.45,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.291Z",
+        "timestamp": "2026-12-22T00:01:29.615Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "S&P 500",
         "label": "S&P 500",
         "region": "United States",
-        "price": 7326.4,
-        "change": 25.07,
-        "changePct": 0.34,
+        "price": 7349.16,
+        "change": 47.83,
+        "changePct": 0.66,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.362Z",
+        "timestamp": "2026-12-22T00:01:29.676Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "NASDAQ",
         "label": "NASDAQ",
         "region": "United States",
-        "price": 24921.367,
-        "change": 33.188,
-        "changePct": 0.13,
+        "price": 25017.283,
+        "change": 129.104,
+        "changePct": 0.52,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.415Z",
+        "timestamp": "2026-12-22T00:01:29.731Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "DOW JONES",
         "label": "DOW JONES",
         "region": "United States",
-        "price": 49709.9,
-        "change": 135.27,
-        "changePct": 0.27,
+        "price": 49799.83,
+        "change": 225.199,
+        "changePct": 0.45,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.465Z",
+        "timestamp": "2026-12-22T00:01:29.790Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -822,7 +802,7 @@
         "changePct": 0.64,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.525Z",
+        "timestamp": "2026-12-22T00:01:29.839Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -834,7 +814,7 @@
         "changePct": 1.26,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.616Z",
+        "timestamp": "2026-12-22T00:01:29.896Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -846,7 +826,7 @@
         "changePct": 1.58,
         "dec": 0,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.668Z",
+        "timestamp": "2026-12-22T00:01:30.012Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -858,7 +838,7 @@
         "changePct": 0.95,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.732Z",
+        "timestamp": "2026-12-22T00:01:30.061Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -870,7 +850,7 @@
         "changePct": 2.71,
         "dec": 0,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.786Z",
+        "timestamp": "2026-12-22T00:01:30.106Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
@@ -882,103 +862,103 @@
         "changePct": 0.13,
         "dec": 2,
         "unit": "",
-        "timestamp": "2026-12-21T17:33:21.873Z",
+        "timestamp": "2026-12-22T00:01:30.165Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "BRENT",
         "label": "BRENT CRUDE",
         "region": "Global",
-        "price": 87.89,
-        "change": 0.09,
-        "changePct": 0.1,
+        "price": 88.71,
+        "change": 0.12,
+        "changePct": 0.14,
         "dec": 2,
         "unit": "$/bbl",
-        "timestamp": "2026-12-21T17:33:21.929Z",
+        "timestamp": "2026-12-22T00:01:30.210Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "WTI",
         "label": "WTI CRUDE",
         "region": "Global",
-        "price": 81.08,
-        "change": 0.39,
-        "changePct": 0.48,
+        "price": 81.83,
+        "change": 0.16,
+        "changePct": 0.2,
         "dec": 2,
         "unit": "$/bbl",
-        "timestamp": "2026-12-21T17:33:21.979Z",
+        "timestamp": "2026-12-22T00:01:30.256Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "GOLD SPOT",
         "label": "GOLD SPOT",
         "region": "Global",
-        "price": 3640.4,
-        "change": -37.5,
-        "changePct": -1.02,
+        "price": 3644,
+        "change": 8.1,
+        "changePct": 0.22,
         "dec": 2,
         "unit": "$/oz",
-        "timestamp": "2026-12-21T17:33:22.029Z",
+        "timestamp": "2026-12-22T00:01:30.301Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "SILVER SPOT",
         "label": "SILVER SPOT",
         "region": "Global",
-        "price": 42.28,
-        "change": -0.859,
-        "changePct": -1.99,
+        "price": 42.45,
+        "change": 0.144,
+        "changePct": 0.34,
         "dec": 3,
         "unit": "$/oz",
-        "timestamp": "2026-12-21T17:33:22.122Z",
+        "timestamp": "2026-12-22T00:01:30.349Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "US 10Y YIELD",
         "label": "US 10Y YIELD",
         "region": "United States",
-        "price": 5.011,
-        "change": 0.032,
-        "changePct": 0.64,
+        "price": 5.01,
+        "change": 0.031,
+        "changePct": 0.62,
         "dec": 2,
         "unit": "%",
-        "timestamp": "2026-12-21T17:33:22.224Z",
+        "timestamp": "2026-12-22T00:01:30.507Z",
         "source": "Yahoo Finance (unofficial)"
       },
       {
         "symbol": "MCX GOLD",
         "label": "MCX GOLD",
         "region": "India",
-        "price": 108100,
-        "change": -1114,
-        "changePct": -1.02,
+        "price": 108206,
+        "change": 241,
+        "changePct": 0.22,
         "dec": 0,
         "unit": "₹/10g",
-        "timestamp": "2026-12-21T17:33:22.312Z",
+        "timestamp": "2026-12-22T00:01:30.555Z",
         "source": "Derived from COMEX GC=F x USD/INR — approx"
       },
       {
         "symbol": "MCX SILVER",
         "label": "MCX SILVER",
         "region": "India",
-        "price": 125548,
-        "change": -2551,
-        "changePct": -1.99,
+        "price": 126053,
+        "change": 428,
+        "changePct": 0.34,
         "dec": 0,
         "unit": "₹/kg",
-        "timestamp": "2026-12-21T17:33:22.365Z",
+        "timestamp": "2026-12-22T00:01:30.605Z",
         "source": "Derived from COMEX SI=F x USD/INR — approx"
       },
       {
         "symbol": "MCX CRUDE",
         "label": "MCX CRUDE",
         "region": "India",
-        "price": 7489,
-        "change": 36,
-        "changePct": 0.48,
+        "price": 7558,
+        "change": 15,
+        "changePct": 0.2,
         "dec": 0,
         "unit": "₹/bbl",
-        "timestamp": "2026-12-21T17:33:22.373Z",
+        "timestamp": "2026-12-22T00:01:30.608Z",
         "source": "Derived from WTI CL=F x USD/INR — approx"
       }
     ]
