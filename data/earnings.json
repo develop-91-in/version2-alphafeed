@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:41:26.923Z",
+  "generatedAt": "2026-12-24T15:24:08.369Z",
   "source": "NSE event calendar (unofficial API) — board-meeting dates for financial results; call times are not published here",
   "entries": [
     {
@@ -30,6 +30,18 @@
       "dateISO": "2026-12-30",
       "co": "Milestone Gears Limited",
       "tk": "MILEGEARS",
+      "type": "Q2 FY27 results announcement"
+    },
+    {
+      "dateISO": "2026-12-30",
+      "co": "Ujin Pharma Limited",
+      "tk": "UJINPHARMA",
+      "type": "Q2 FY27 results announcement"
+    },
+    {
+      "dateISO": "2026-12-31",
+      "co": "SRG Housing Finance Limited",
+      "tk": "SRGHFL",
       "type": "Q2 FY27 results announcement"
     }
   ]
