@@ -1,25 +1,7 @@
 {
-  "generatedAt": "2026-12-24T15:24:08.369Z",
+  "generatedAt": "2026-12-25T15:27:12.923Z",
   "source": "NSE event calendar (unofficial API) — board-meeting dates for financial results; call times are not published here",
   "entries": [
-    {
-      "dateISO": "2026-12-25",
-      "co": "BF Utilities Limited",
-      "tk": "BFUTILITIE",
-      "type": "Financial results announcement"
-    },
-    {
-      "dateISO": "2026-12-25",
-      "co": "BF Utilities Limited",
-      "tk": "BFUTILITIE",
-      "type": "Q2 FY27 results announcement"
-    },
-    {
-      "dateISO": "2026-12-25",
-      "co": "Mehta Hitech Industries Limited",
-      "tk": "MEHTAHITEC",
-      "type": "Q2 FY27 results announcement"
-    },
     {
       "dateISO": "2026-12-28",
       "co": "Vivimed Labs Limited",
@@ -30,6 +12,12 @@
       "dateISO": "2026-12-30",
       "co": "Milestone Gears Limited",
       "tk": "MILEGEARS",
+      "type": "Q2 FY27 results announcement"
+    },
+    {
+      "dateISO": "2026-12-30",
+      "co": "Monomark Engineering (India) Limited",
+      "tk": "MONOMARK",
       "type": "Q2 FY27 results announcement"
     },
     {
