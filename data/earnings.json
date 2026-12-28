@@ -1,13 +1,7 @@
 {
-  "generatedAt": "2026-12-27T16:27:52.504Z",
+  "generatedAt": "2026-12-28T18:31:19.621Z",
   "source": "NSE event calendar (unofficial API) — board-meeting dates for financial results; call times are not published here",
   "entries": [
-    {
-      "dateISO": "2026-12-28",
-      "co": "Vivimed Labs Limited",
-      "tk": "VIVIMEDLAB",
-      "type": "Financial results announcement"
-    },
     {
       "dateISO": "2026-12-30",
       "co": "Milestone Gears Limited",
@@ -30,6 +24,12 @@
       "dateISO": "2026-12-31",
       "co": "SRG Housing Finance Limited",
       "tk": "SRGHFL",
+      "type": "Q2 FY27 results announcement"
+    },
+    {
+      "dateISO": "2026-12-31",
+      "co": "TMC Transformers (India) Limited",
+      "tk": "TMCINDIA",
       "type": "Q2 FY27 results announcement"
     }
   ]
