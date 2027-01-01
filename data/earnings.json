@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:00:21.460Z",
+  "generatedAt": "2027-01-01T18:23:53.221Z",
   "source": "NSE event calendar (unofficial API) — board-meeting dates for financial results; call times are not published here",
   "entries": [
     {
@@ -28,8 +28,20 @@
     },
     {
       "dateISO": "2027-01-08",
+      "co": "Digjam Limited",
+      "tk": "DIGJAMLMTD",
+      "type": "Q3 FY27 results announcement"
+    },
+    {
+      "dateISO": "2027-01-08",
       "co": "Plastiblends India Limited",
       "tk": "PLASTIBLEN",
+      "type": "Q3 FY27 results announcement"
+    },
+    {
+      "dateISO": "2027-01-09",
+      "co": "Avenue Supermarts Limited",
+      "tk": "DMART",
       "type": "Q3 FY27 results announcement"
     }
   ]
